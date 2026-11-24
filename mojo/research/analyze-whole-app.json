@@ -1,0 +1,3572 @@
+{
+  "schema": "mojo-anything/analyze@1",
+  "language": "python",
+  "summary": {
+    "packages": 2,
+    "source_files": 148,
+    "test_files": 53,
+    "ui_files": 0,
+    "loc": 31181,
+    "units": 29,
+    "ready": 16,
+    "caution": 12,
+    "blocked": 1,
+    "keep": 0,
+    "parse_errors": 0
+  },
+  "packages": [
+    {
+      "name": "EnergyPlus-MojoPort",
+      "dir": "",
+      "order": 1,
+      "runtime": "portable",
+      "workspace_deps": [],
+      "test_files": 52,
+      "units": [
+        "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/",
+        "cmake/",
+        "cmake/codesign_doc/",
+        "doc/cmake/",
+        "doc/readthedocs/sphinx/",
+        "doc/tools/",
+        "idd/schema/",
+        "mojo/oracles/psychrometrics/",
+        "scripts/dev/",
+        "scripts/diagnostics/",
+        "scripts/package_tests/",
+        "scripts/package_tests/ep_testing/",
+        "src/EnergyPlus/api/",
+        "src/Transition/",
+        "testfiles/",
+        "testfiles/API/",
+        "third_party/eigen/debug/gdb/",
+        "third_party/eigen/scripts/",
+        "third_party/gtest/googlemock/scripts/",
+        "third_party/gtest/googlemock/scripts/generator/",
+        "third_party/gtest/googlemock/scripts/generator/cpp/",
+        "third_party/gtest/googletest/scripts/",
+        "third_party/re2/benchlog/",
+        "third_party/re2/re2/",
+        "tst/EnergyPlus/api/",
+        "tst/EnergyPlus/api/TestRuntimeReleasesTheGIL/",
+        "workflows/"
+      ]
+    },
+    {
+      "name": "third_party/EP-Launch-Lite",
+      "dir": "third_party/EP-Launch-Lite",
+      "order": 2,
+      "runtime": "portable",
+      "workspace_deps": [],
+      "test_files": 1,
+      "units": [
+        "third_party/EP-Launch-Lite/EP-Launch-Lite.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "id": "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/EP-Launch-Lite.py",
+        "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py"
+      ],
+      "loc": 274,
+      "wave": 1,
+      "readiness": 74,
+      "status": "blocked",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "dynamic-code",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:338",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:338"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:125",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:140",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:189"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:35",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:42"
+          ]
+        },
+        {
+          "risk": "reflection",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:338",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:338"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:133",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:233",
+            "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/__boot__.py:234"
+          ]
+        }
+      ],
+      "internal_deps": [
+        "third_party/EP-Launch-Lite/EPLaunchLite/"
+      ],
+      "workspace_deps": [],
+      "external_deps": [
+        "gtk"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.2,
+      "priority": 59,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Uses dynamic code (eval, new Function or computed imports).",
+        "1 PyPI dependencies not in the crate table: check them by hand."
+      ]
+    },
+    {
+      "id": "cmake/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "cmake/PythonCopyStandardLib.py",
+        "cmake/PythonFixUpTclTk.py",
+        "cmake/PythonGetBitSize.py",
+        "cmake/PythonInstallCLITools.py",
+        "cmake/ReverseDDPostProcess.py"
+      ],
+      "loc": 613,
+      "wave": 0,
+      "readiness": 61,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 5,
+          "samples": [
+            "cmake/PythonCopyStandardLib.py:106",
+            "cmake/PythonCopyStandardLib.py:106",
+            "cmake/PythonCopyStandardLib.py:106"
+          ]
+        },
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "cmake/PythonFixUpTclTk.py:87"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "cmake/PythonFixUpTclTk.py:74"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "cmake/PythonCopyStandardLib.py:97",
+            "cmake/PythonInstallCLITools.py:82",
+            "cmake/ReverseDDPostProcess.py:86"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "cmake/ReverseDDPostProcess.py:176"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "cmake/PythonFixUpTclTk.py:98",
+            "cmake/PythonInstallCLITools.py:85",
+            "cmake/ReverseDDPostProcess.py:111"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "cmake/PythonFixUpTclTk.py:142"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.4,
+      "priority": 48,
+      "exports": 13,
+      "bridgeable": 8,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "cmake/codesign_doc/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "cmake/codesign_doc/conf.py"
+      ],
+      "loc": 178,
+      "wave": 0,
+      "readiness": 95,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "cmake/codesign_doc/conf.py:160"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "git"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 65,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "1 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "doc/cmake/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "doc/cmake/build_search_index.py",
+        "doc/cmake/fix_chunked_html.py"
+      ],
+      "loc": 283,
+      "wave": 0,
+      "readiness": 88,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "doc/cmake/fix_chunked_html.py:179",
+            "doc/cmake/fix_chunked_html.py:195"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "doc/cmake/build_search_index.py:66"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "doc/cmake/fix_chunked_html.py:247"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 3.9,
+      "priority": 69,
+      "exports": 6,
+      "bridgeable": 4,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "doc/readthedocs/sphinx/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "doc/readthedocs/sphinx/conf.py"
+      ],
+      "loc": 266,
+      "wave": 0,
+      "readiness": 95,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 13,
+          "samples": [
+            "doc/readthedocs/sphinx/conf.py:97",
+            "doc/readthedocs/sphinx/conf.py:100",
+            "doc/readthedocs/sphinx/conf.py:104"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.3,
+      "priority": 69,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "doc/tools/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "doc/tools/create_changelog.py",
+        "doc/tools/example_file_objects.py",
+        "doc/tools/example_file_summary.py",
+        "doc/tools/idd_parser_library.py",
+        "doc/tools/idf_parser_library.py",
+        "doc/tools/idf_summary_class.py",
+        "doc/tools/parse_ems_actuators.py",
+        "doc/tools/parse_latex_log.py",
+        "doc/tools/parse_output_variables.py"
+      ],
+      "loc": 2121,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 28,
+          "samples": [
+            "doc/tools/create_changelog.py:124",
+            "doc/tools/example_file_summary.py:173",
+            "doc/tools/example_file_summary.py:179"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "doc/tools/parse_ems_actuators.py:280",
+            "doc/tools/parse_ems_actuators.py:281",
+            "doc/tools/parse_latex_log.py:85"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "doc/tools/parse_ems_actuators.py:130",
+            "doc/tools/parse_latex_log.py:82"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 39,
+          "samples": [
+            "doc/tools/create_changelog.py:176",
+            "doc/tools/create_changelog.py:179",
+            "doc/tools/create_changelog.py:199"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 11,
+          "samples": [
+            "doc/tools/create_changelog.py:152",
+            "doc/tools/create_changelog.py:187",
+            "doc/tools/create_changelog.py:231"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "doc/tools/idd_parser_library.py:62",
+            "doc/tools/idf_parser_library.py:62",
+            "doc/tools/idf_parser_library.py:108"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 14,
+          "samples": [
+            "doc/tools/create_changelog.py:64",
+            "doc/tools/create_changelog.py:68",
+            "doc/tools/create_changelog.py:114"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "doc/tools/parse_ems_actuators.py:181"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "idd-parser-library",
+        "idf-parser-library",
+        "idf-summary-class",
+        "urllib2"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.1,
+      "priority": 21,
+      "exports": 28,
+      "bridgeable": 18,
+      "notes": [
+        "4 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "idd/schema/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "idd/schema/generate_epJSON_schema.py",
+        "idd/schema/idd_parser.py",
+        "idd/schema/modify_schema.py"
+      ],
+      "loc": 1262,
+      "wave": 0,
+      "readiness": 30,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 10,
+          "samples": [
+            "idd/schema/idd_parser.py:73",
+            "idd/schema/idd_parser.py:205",
+            "idd/schema/idd_parser.py:480"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 26,
+          "samples": [
+            "idd/schema/idd_parser.py:60",
+            "idd/schema/idd_parser.py:80",
+            "idd/schema/idd_parser.py:195"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "idd/schema/idd_parser.py:79",
+            "idd/schema/idd_parser.py:97"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "idd/schema/idd_parser.py:546",
+            "idd/schema/idd_parser.py:674"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 31,
+          "samples": [
+            "idd/schema/idd_parser.py:252",
+            "idd/schema/idd_parser.py:294",
+            "idd/schema/idd_parser.py:321"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "idd-parser",
+        "modify-schema"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.4,
+      "priority": 32,
+      "exports": 29,
+      "bridgeable": 26,
+      "notes": [
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "mojo/oracles/psychrometrics/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "mojo/oracles/psychrometrics/gen.py",
+        "mojo/oracles/psychrometrics/inputs.py"
+      ],
+      "loc": 276,
+      "wave": 0,
+      "readiness": 85,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "integer-semantics",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "mojo/oracles/psychrometrics/inputs.py:89",
+            "mojo/oracles/psychrometrics/inputs.py:90",
+            "mojo/oracles/psychrometrics/inputs.py:97"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 5,
+          "samples": [
+            "mojo/oracles/psychrometrics/gen.py:80",
+            "mojo/oracles/psychrometrics/gen.py:84",
+            "mojo/oracles/psychrometrics/inputs.py:27"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "mojo/oracles/psychrometrics/inputs.py:23"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 7.6,
+      "priority": 75,
+      "exports": 11,
+      "bridgeable": 9,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "scripts/dev/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "scripts/dev/adjust_ctests_costs.py",
+        "scripts/dev/analyze_state.py",
+        "scripts/dev/api_debug_helper.py",
+        "scripts/dev/base_hook.py",
+        "scripts/dev/build_regression_summary.py",
+        "scripts/dev/change_version.py",
+        "scripts/dev/check_constexpr.py",
+        "scripts/dev/check_error_summary_increment.py",
+        "scripts/dev/check_for_bom_in_idfs.py",
+        "scripts/dev/check_for_c_style_comments.py",
+        "scripts/dev/check_for_enum_scope_usage.py",
+        "scripts/dev/check_for_malformed_enums.py",
+        "scripts/dev/check_for_switch_case_parentheses.py",
+        "scripts/dev/check_for_tabs.py",
+        "scripts/dev/check_format_strings.py",
+        "scripts/dev/check_non_utf8.py",
+        "scripts/dev/check_stray_fields_in_idd.py",
+        "scripts/dev/clear_coverage_results.py",
+        "scripts/dev/colorize_cppcheck_results.py",
+        "scripts/dev/compare_output_reports.py",
+        "scripts/dev/ensure_unique_html_tables.py",
+        "scripts/dev/find_byref_bool_override.py",
+        "scripts/dev/find_included_cc_files.py",
+        "scripts/dev/gha_coverage_summary.py",
+        "scripts/dev/gha_regressions.py",
+        "scripts/dev/license-check.py",
+        "scripts/dev/license-update.py",
+        "scripts/dev/licensetext.py",
+        "scripts/dev/make_pretty.py",
+        "scripts/dev/update_gha_actions.py",
+        "scripts/dev/update_nist_escalation.py",
+        "scripts/dev/validate_idd_units.py",
+        "scripts/dev/verify_cmake_dirs.py",
+        "scripts/dev/verify_idfs_in_cmake.py",
+        "scripts/dev/verify_signature.py"
+      ],
+      "loc": 7773,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 62,
+          "samples": [
+            "scripts/dev/adjust_ctests_costs.py:129",
+            "scripts/dev/adjust_ctests_costs.py:130",
+            "scripts/dev/adjust_ctests_costs.py:132"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 48,
+          "samples": [
+            "scripts/dev/adjust_ctests_costs.py:237",
+            "scripts/dev/analyze_state.py:124",
+            "scripts/dev/base_hook.py:279"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 43,
+          "samples": [
+            "scripts/dev/adjust_ctests_costs.py:148",
+            "scripts/dev/adjust_ctests_costs.py:153",
+            "scripts/dev/check_constexpr.py:77"
+          ]
+        },
+        {
+          "risk": "regex-syntax",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "scripts/dev/check_for_enum_scope_usage.py:83",
+            "scripts/dev/check_format_strings.py:65",
+            "scripts/dev/check_format_strings.py:68"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 31,
+          "samples": [
+            "scripts/dev/adjust_ctests_costs.py:218",
+            "scripts/dev/base_hook.py:92",
+            "scripts/dev/base_hook.py:94"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 12,
+          "samples": [
+            "scripts/dev/base_hook.py:405",
+            "scripts/dev/base_hook.py:405",
+            "scripts/dev/base_hook.py:413"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 12,
+          "samples": [
+            "scripts/dev/base_hook.py:72",
+            "scripts/dev/base_hook.py:137",
+            "scripts/dev/check_constexpr.py:150"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 7,
+          "samples": [
+            "scripts/dev/clear_coverage_results.py:79",
+            "scripts/dev/gha_regressions.py:546",
+            "scripts/dev/gha_regressions.py:579"
+          ]
+        },
+        {
+          "risk": "concurrency",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "scripts/dev/gha_regressions.py:497",
+            "scripts/dev/make_pretty.py:193"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 56,
+          "samples": [
+            "scripts/dev/base_hook.py:270",
+            "scripts/dev/base_hook.py:373",
+            "scripts/dev/base_hook.py:381"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 24,
+          "samples": [
+            "scripts/dev/adjust_ctests_costs.py:119",
+            "scripts/dev/adjust_ctests_costs.py:127",
+            "scripts/dev/adjust_ctests_costs.py:140"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 12,
+          "samples": [
+            "scripts/dev/check_for_enum_scope_usage.py:172",
+            "scripts/dev/check_for_enum_scope_usage.py:179",
+            "scripts/dev/check_for_enum_scope_usage.py:184"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "base-hook",
+        "bs4",
+        "energyplus-regressions",
+        "licensetext",
+        "matplotlib",
+        "numpy",
+        "packaging",
+        "pandas",
+        "pyenergyplus",
+        "requests",
+        "tabulate",
+        "tqdm"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 5.0,
+      "priority": 23,
+      "exports": 128,
+      "bridgeable": 65,
+      "notes": [
+        "7 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "scripts/diagnostics/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "scripts/diagnostics/afn_auditor.py",
+        "scripts/diagnostics/auditor.py"
+      ],
+      "loc": 514,
+      "wave": 0,
+      "readiness": 65,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "scripts/diagnostics/afn_auditor.py:261"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 12,
+          "samples": [
+            "scripts/diagnostics/afn_auditor.py:199",
+            "scripts/diagnostics/afn_auditor.py:204",
+            "scripts/diagnostics/afn_auditor.py:209"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "scripts/diagnostics/afn_auditor.py:117",
+            "scripts/diagnostics/afn_auditor.py:186",
+            "scripts/diagnostics/auditor.py:62"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "scripts/diagnostics/afn_auditor.py:116",
+            "scripts/diagnostics/auditor.py:57"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 12,
+          "samples": [
+            "scripts/diagnostics/afn_auditor.py:154",
+            "scripts/diagnostics/afn_auditor.py:160",
+            "scripts/diagnostics/afn_auditor.py:239"
+          ]
+        },
+        {
+          "risk": "clock-and-random",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "scripts/diagnostics/afn_auditor.py:261"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "auditor"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.9,
+      "priority": 60,
+      "exports": 3,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "scripts/package_tests/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "scripts/package_tests/runner.py"
+      ],
+      "loc": 275,
+      "wave": 0,
+      "readiness": 90,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "scripts/package_tests/runner.py:139"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "scripts/package_tests/runner.py:167"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 12,
+          "samples": [
+            "scripts/package_tests/runner.py:140",
+            "scripts/package_tests/runner.py:164",
+            "scripts/package_tests/runner.py:167"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.7,
+      "priority": 64,
+      "exports": 4,
+      "bridgeable": 2,
+      "notes": [
+        "6 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "scripts/package_tests/ep_testing/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "scripts/package_tests/ep_testing/__init__.py",
+        "scripts/package_tests/ep_testing/constants.py"
+      ],
+      "loc": 93,
+      "wave": 0,
+      "readiness": 98,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "scripts/package_tests/ep_testing/constants.py:60",
+            "scripts/package_tests/ep_testing/constants.py:68",
+            "scripts/package_tests/ep_testing/constants.py:105"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 66,
+      "exports": 3,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/EnergyPlus/api/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "src/EnergyPlus/api/__init__.py",
+        "src/EnergyPlus/api/api.py",
+        "src/EnergyPlus/api/autosizing.py",
+        "src/EnergyPlus/api/common.py",
+        "src/EnergyPlus/api/datatransfer.py",
+        "src/EnergyPlus/api/func.py",
+        "src/EnergyPlus/api/plugin.py",
+        "src/EnergyPlus/api/plugin_tester.py",
+        "src/EnergyPlus/api/runtime.py",
+        "src/EnergyPlus/api/state.py"
+      ],
+      "loc": 3458,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 69,
+          "samples": [
+            "src/EnergyPlus/api/common.py:69",
+            "src/EnergyPlus/api/common.py:104",
+            "src/EnergyPlus/api/common.py:104"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 10,
+          "samples": [
+            "src/EnergyPlus/api/api.py:157",
+            "src/EnergyPlus/api/func.py:585",
+            "src/EnergyPlus/api/plugin_tester.py:191"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/EnergyPlus/api/common.py:65",
+            "src/EnergyPlus/api/datatransfer.py:89",
+            "src/EnergyPlus/api/plugin.py:66"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 57,
+          "samples": [
+            "src/EnergyPlus/api/api.py:156",
+            "src/EnergyPlus/api/datatransfer.py:413",
+            "src/EnergyPlus/api/datatransfer.py:441"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/EnergyPlus/api/plugin.py:103"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyenergyplus"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.3,
+      "priority": 13,
+      "exports": 19,
+      "bridgeable": 3,
+      "notes": [
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "src/Transition/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "src/Transition/table_convert.py",
+        "src/Transition/transition_coil_heating_gas.py"
+      ],
+      "loc": 278,
+      "wave": 0,
+      "readiness": 85,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "src/Transition/transition_coil_heating_gas.py:69",
+            "src/Transition/transition_coil_heating_gas.py:70"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "src/Transition/table_convert.py:60",
+            "src/Transition/table_convert.py:78",
+            "src/Transition/transition_coil_heating_gas.py:60"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "src/Transition/transition_coil_heating_gas.py:67"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 7.2,
+      "priority": 74,
+      "exports": 4,
+      "bridgeable": 3,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "testfiles/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py",
+        "testfiles/PythonPlugin1ZoneUncontrolledTrackHistory.py",
+        "testfiles/PythonPluginAirflowNetworkOpeningControlByHumidity.py",
+        "testfiles/PythonPluginCondFD_Enet.py",
+        "testfiles/PythonPluginConstantVolumePurchasedAir.py",
+        "testfiles/PythonPluginCurveOverride_PackagedTerminalHeatPump.py",
+        "testfiles/PythonPluginCustomOutputVariable.py",
+        "testfiles/PythonPluginCustomSchedule.py",
+        "testfiles/PythonPluginCustomTrendVariable.py",
+        "testfiles/PythonPluginDemandManager_LargeOffice.py",
+        "testfiles/PythonPluginDiscreteAirSystemSizes.py",
+        "testfiles/PythonPluginLoadBasedMultiSpeedDXCoilOverrideControl.py",
+        "testfiles/PythonPluginLrgOff_GridStorageSmoothing.py",
+        "testfiles/PythonPluginMultiSpeedHeatPumpOverrideControl.py",
+        "testfiles/PythonPluginPlantLoopOverrideControl.py",
+        "testfiles/PythonPluginPlantOperation_largeOff.py",
+        "testfiles/PythonPluginReplaceTraditionalManagers_LargeOffice.py",
+        "testfiles/PythonPluginSolarHeating.py",
+        "testfiles/PythonPluginTestMathAndKill.py",
+        "testfiles/PythonPluginThermochromicWindow.py",
+        "testfiles/PythonPluginUserDefined5ZoneAirCooled.py",
+        "testfiles/PythonPluginUserDefinedWindACAuto.py",
+        "testfiles/PythonPluginWindowShadeControl.py",
+        "testfiles/PythonPlugin_SingleFamilyHouse_TwoSpeed_MultiStageElectricSuppCoil.py"
+      ],
+      "loc": 4725,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 133,
+          "samples": [
+            "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py:60",
+            "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py:68",
+            "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py:71"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 53,
+          "samples": [
+            "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py:59",
+            "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py:81",
+            "testfiles/PythonPlugin1ZoneUncontrolledCondFD.py:91"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "testfiles/PythonPluginDiscreteAirSystemSizes.py:72",
+            "testfiles/PythonPluginDiscreteAirSystemSizes.py:75"
+          ]
+        },
+        {
+          "risk": "integer-semantics",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "testfiles/PythonPluginTestMathAndKill.py:67"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 4,
+          "samples": [
+            "testfiles/PythonPluginSolarHeating.py:325",
+            "testfiles/PythonPluginTestMathAndKill.py:101",
+            "testfiles/PythonPluginTestMathAndKill.py:150"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyenergyplus"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.6,
+      "priority": 14,
+      "exports": 53,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "testfiles/API/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "testfiles/API/tk_gui_demonstration.py",
+        "testfiles/API/user_defined_equipment.py"
+      ],
+      "loc": 530,
+      "wave": 0,
+      "readiness": 71,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 7,
+          "samples": [
+            "testfiles/API/user_defined_equipment.py:204",
+            "testfiles/API/user_defined_equipment.py:271",
+            "testfiles/API/user_defined_equipment.py:281"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "testfiles/API/tk_gui_demonstration.py:65"
+          ]
+        },
+        {
+          "risk": "concurrency",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "testfiles/API/tk_gui_demonstration.py:114"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "testfiles/API/tk_gui_demonstration.py:77",
+            "testfiles/API/tk_gui_demonstration.py:102",
+            "testfiles/API/user_defined_equipment.py:70"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "energyplus-api-helpers",
+        "pyenergyplus"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.6,
+      "priority": 54,
+      "exports": 5,
+      "bridgeable": 1,
+      "notes": [
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/EP-Launch-Lite/EP-Launch-Lite.py",
+      "package": "third_party/EP-Launch-Lite",
+      "files": [
+        "third_party/EP-Launch-Lite/EP-Launch-Lite.py"
+      ],
+      "loc": 15,
+      "wave": 1,
+      "readiness": 100,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [],
+      "internal_deps": [
+        "third_party/EP-Launch-Lite/EPLaunchLite/"
+      ],
+      "workspace_deps": [],
+      "external_deps": [
+        "gtk"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 6.7,
+      "priority": 73,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 PyPI dependencies not in the crate table: check them by hand."
+      ]
+    },
+    {
+      "id": "third_party/EP-Launch-Lite/EPLaunchLite/",
+      "package": "third_party/EP-Launch-Lite",
+      "files": [
+        "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/EnergyPlusPath.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/EnergyPlusThread.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/FileTypes.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/International.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/Settings.py",
+        "third_party/EP-Launch-Lite/EPLaunchLite/__init__.py"
+      ],
+      "loc": 673,
+      "wave": 0,
+      "readiness": 31,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "third_party/EP-Launch-Lite/EPLaunchLite/EnergyPlusPath.py:22"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 25,
+          "samples": [
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:22",
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:97",
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:253"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:17",
+            "third_party/EP-Launch-Lite/EPLaunchLite/EnergyPlusPath.py:4",
+            "third_party/EP-Launch-Lite/EPLaunchLite/EnergyPlusThread.py:8"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 3,
+          "samples": [
+            "third_party/EP-Launch-Lite/EPLaunchLite/EnergyPlusPath.py:26",
+            "third_party/EP-Launch-Lite/EPLaunchLite/International.py:147",
+            "third_party/EP-Launch-Lite/EPLaunchLite/International.py:166"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 5,
+          "samples": [
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:69",
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:254",
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:386"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "third_party/EP-Launch-Lite/EPLaunchLite/EPLaunchLiteWindow.py:363"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "energypluspath",
+        "energyplusthread",
+        "filetypes",
+        "gobject",
+        "gtk",
+        "international",
+        "settings"
+      ],
+      "direct_tests": 0,
+      "fan_in": 2,
+      "density": 0.7,
+      "priority": 29,
+      "exports": 11,
+      "bridgeable": 5,
+      "notes": [
+        "7 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/eigen/debug/gdb/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/eigen/debug/gdb/__init__.py",
+        "third_party/eigen/debug/gdb/printers.py"
+      ],
+      "loc": 163,
+      "wave": 0,
+      "readiness": 82,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "third_party/eigen/debug/gdb/printers.py:50"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "third_party/eigen/debug/gdb/printers.py:37",
+            "third_party/eigen/debug/gdb/printers.py:81",
+            "third_party/eigen/debug/gdb/printers.py:135"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 6,
+          "samples": [
+            "third_party/eigen/debug/gdb/printers.py:120",
+            "third_party/eigen/debug/gdb/printers.py:122",
+            "third_party/eigen/debug/gdb/printers.py:123"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 3,
+          "samples": [
+            "third_party/eigen/debug/gdb/printers.py:101",
+            "third_party/eigen/debug/gdb/printers.py:109",
+            "third_party/eigen/debug/gdb/printers.py:165"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "third_party/eigen/debug/gdb/printers.py:68"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.8,
+      "priority": 62,
+      "exports": 5,
+      "bridgeable": 3,
+      "notes": [
+        "1 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/eigen/scripts/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/eigen/scripts/relicense.py"
+      ],
+      "loc": 62,
+      "wave": 0,
+      "readiness": 92,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "third_party/eigen/scripts/relicense.py:47"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 1,
+          "samples": [
+            "third_party/eigen/scripts/relicense.py:44"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "third_party/eigen/scripts/relicense.py:46"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.8,
+      "priority": 71,
+      "exports": 1,
+      "bridgeable": 1,
+      "notes": [
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/gtest/googlemock/scripts/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/gtest/googlemock/scripts/fuse_gmock_files.py"
+      ],
+      "loc": 197,
+      "wave": 0,
+      "readiness": 78,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:131",
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:173"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 9,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:93",
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:99",
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:113"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:161",
+            "third_party/gtest/googlemock/scripts/fuse_gmock_files.py:199"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "fuse-gtest-files"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.0,
+      "priority": 59,
+      "exports": 8,
+      "bridgeable": 7,
+      "notes": [
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/gtest/googlemock/scripts/generator/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/gtest/googlemock/scripts/generator/gmock_gen.py"
+      ],
+      "loc": 25,
+      "wave": 0,
+      "readiness": 100,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 61,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/gtest/googlemock/scripts/generator/cpp/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/gtest/googlemock/scripts/generator/cpp/__init__.py",
+        "third_party/gtest/googlemock/scripts/generator/cpp/ast.py",
+        "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py",
+        "third_party/gtest/googlemock/scripts/generator/cpp/keywords.py",
+        "third_party/gtest/googlemock/scripts/generator/cpp/tokenize.py",
+        "third_party/gtest/googlemock/scripts/generator/cpp/utils.py"
+      ],
+      "loc": 2031,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 56,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:199",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:234",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:473"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 16,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py:146",
+            "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py:228",
+            "third_party/gtest/googlemock/scripts/generator/cpp/keywords.py:33"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 79,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:48",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:50",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:54"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 33,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:135",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:136",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:149"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 25,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:101",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:107",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:142"
+          ]
+        },
+        {
+          "risk": "generators",
+          "severity": "medium",
+          "count": 10,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:52",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:52",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:732"
+          ]
+        },
+        {
+          "risk": "number-semantics",
+          "severity": "low",
+          "count": 15,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py:115",
+            "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py:115",
+            "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py:116"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 14,
+          "samples": [
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:32",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:729",
+            "third_party/gtest/googlemock/scripts/generator/cpp/ast.py:735"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "--builtin--",
+        "sets"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 6.1,
+      "priority": 25,
+      "exports": 31,
+      "bridgeable": 5,
+      "notes": [
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "6 imports use aliases or virtual modules and were not followed.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/gtest/googletest/scripts/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/gtest/googletest/scripts/common.py",
+        "third_party/gtest/googletest/scripts/fuse_gtest_files.py",
+        "third_party/gtest/googletest/scripts/gen_gtest_pred_impl.py",
+        "third_party/gtest/googletest/scripts/release_docs.py",
+        "third_party/gtest/googletest/scripts/run_with_path.py",
+        "third_party/gtest/googletest/scripts/upload.py",
+        "third_party/gtest/googletest/scripts/upload_gtest.py"
+      ],
+      "loc": 2312,
+      "wave": 0,
+      "readiness": 0,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 18,
+          "samples": [
+            "third_party/gtest/googletest/scripts/gen_gtest_pred_impl.py:181",
+            "third_party/gtest/googletest/scripts/release_docs.py:85",
+            "third_party/gtest/googletest/scripts/run_with_path.py:21"
+          ]
+        },
+        {
+          "risk": "dynamic-regex",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "third_party/gtest/googletest/scripts/release_docs.py:107",
+            "third_party/gtest/googletest/scripts/upload.py:849"
+          ]
+        },
+        {
+          "risk": "unordered-iteration",
+          "severity": "high",
+          "count": 2,
+          "samples": [
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:153",
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:181"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 85,
+          "samples": [
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:96",
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:125",
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:209"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 66,
+          "samples": [
+            "third_party/gtest/googletest/scripts/common.py:46",
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:89",
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:103"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 8,
+          "samples": [
+            "third_party/gtest/googletest/scripts/release_docs.py:89",
+            "third_party/gtest/googletest/scripts/upload.py:130",
+            "third_party/gtest/googletest/scripts/upload.py:139"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 26,
+          "samples": [
+            "third_party/gtest/googletest/scripts/fuse_gtest_files.py:63",
+            "third_party/gtest/googletest/scripts/upload.py:64",
+            "third_party/gtest/googletest/scripts/upload.py:92"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "common",
+        "cookielib",
+        "md5",
+        "sets",
+        "urllib2",
+        "urlparse"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.5,
+      "priority": 18,
+      "exports": 52,
+      "bridgeable": 39,
+      "notes": [
+        "6 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/re2/benchlog/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/re2/benchlog/benchplot.py"
+      ],
+      "loc": 70,
+      "wave": 0,
+      "readiness": 87,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 4,
+          "samples": [
+            "third_party/re2/benchlog/benchplot.py:53",
+            "third_party/re2/benchlog/benchplot.py:57",
+            "third_party/re2/benchlog/benchplot.py:59"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "third_party/re2/benchlog/benchplot.py:30",
+            "third_party/re2/benchlog/benchplot.py:38"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 1,
+          "samples": [
+            "third_party/re2/benchlog/benchplot.py:8"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 1,
+          "samples": [
+            "third_party/re2/benchlog/benchplot.py:89"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 11.4,
+      "priority": 82,
+      "exports": 1,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "third_party/re2/re2/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "third_party/re2/re2/make_unicode_casefold.py",
+        "third_party/re2/re2/make_unicode_groups.py",
+        "third_party/re2/re2/unicode.py"
+      ],
+      "loc": 451,
+      "wave": 0,
+      "readiness": 51,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 3,
+          "samples": [
+            "third_party/re2/re2/make_unicode_casefold.py:87",
+            "third_party/re2/re2/unicode.py:171",
+            "third_party/re2/re2/unicode.py:173"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 28,
+          "samples": [
+            "third_party/re2/re2/make_unicode_casefold.py:39",
+            "third_party/re2/re2/make_unicode_casefold.py:44",
+            "third_party/re2/re2/make_unicode_casefold.py:55"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 20,
+          "samples": [
+            "third_party/re2/re2/make_unicode_casefold.py:35",
+            "third_party/re2/re2/make_unicode_casefold.py:50",
+            "third_party/re2/re2/make_unicode_casefold.py:52"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 2,
+          "samples": [
+            "third_party/re2/re2/unicode.py:22",
+            "third_party/re2/re2/unicode.py:26"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 14,
+          "samples": [
+            "third_party/re2/re2/make_unicode_casefold.py:65",
+            "third_party/re2/re2/make_unicode_casefold.py:121",
+            "third_party/re2/re2/make_unicode_casefold.py:124"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "six",
+        "unicode"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 4.2,
+      "priority": 51,
+      "exports": 11,
+      "bridgeable": 6,
+      "notes": [
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "tst/EnergyPlus/api/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "tst/EnergyPlus/api/TestAutosizing.py",
+        "tst/EnergyPlus/api/TestDataTransfer.py",
+        "tst/EnergyPlus/api/TestFunctional.py",
+        "tst/EnergyPlus/api/TestRuntime.py",
+        "tst/EnergyPlus/api/TestRuntimeDeleteState.py",
+        "tst/EnergyPlus/api/TestRuntimeReleasesTheGIL.py",
+        "tst/EnergyPlus/api/TestRuntimeResetState.py"
+      ],
+      "loc": 721,
+      "wave": 0,
+      "readiness": 52,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 9,
+          "samples": [
+            "tst/EnergyPlus/api/TestDataTransfer.py:177",
+            "tst/EnergyPlus/api/TestRuntime.py:95",
+            "tst/EnergyPlus/api/TestRuntime.py:107"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 22,
+          "samples": [
+            "tst/EnergyPlus/api/TestDataTransfer.py:145",
+            "tst/EnergyPlus/api/TestDataTransfer.py:147",
+            "tst/EnergyPlus/api/TestDataTransfer.py:149"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 4,
+          "samples": [
+            "tst/EnergyPlus/api/TestDataTransfer.py:71",
+            "tst/EnergyPlus/api/TestRuntime.py:63",
+            "tst/EnergyPlus/api/TestRuntime.py:68"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 7,
+          "samples": [
+            "tst/EnergyPlus/api/TestDataTransfer.py:81",
+            "tst/EnergyPlus/api/TestDataTransfer.py:89",
+            "tst/EnergyPlus/api/TestDataTransfer.py:117"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "pyenergyplus"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 1.5,
+      "priority": 41,
+      "exports": 9,
+      "bridgeable": 9,
+      "notes": [
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "tst/EnergyPlus/api/TestRuntimeReleasesTheGIL/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "tst/EnergyPlus/api/TestRuntimeReleasesTheGIL/mcve_gil.py"
+      ],
+      "loc": 55,
+      "wave": 0,
+      "readiness": 99,
+      "status": "ready",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "this-does-not-exist"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 0.0,
+      "priority": 64,
+      "exports": 0,
+      "bridgeable": 0,
+      "notes": [
+        "1 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    },
+    {
+      "id": "workflows/",
+      "package": "EnergyPlus-MojoPort",
+      "files": [
+        "workflows/app_g_postprocess.py",
+        "workflows/calc_soil_surface_temp.py",
+        "workflows/coeff_check.py",
+        "workflows/coeff_conv.py",
+        "workflows/convert_input_format.py",
+        "workflows/energyplus.py",
+        "workflows/transition.py"
+      ],
+      "loc": 1487,
+      "wave": 0,
+      "readiness": 13,
+      "status": "caution",
+      "bridge": "mojo-py",
+      "platforms": [],
+      "risks": [
+        {
+          "risk": "string-offsets",
+          "severity": "high",
+          "count": 21,
+          "samples": [
+            "workflows/app_g_postprocess.py:106",
+            "workflows/calc_soil_surface_temp.py:157",
+            "workflows/calc_soil_surface_temp.py:158"
+          ]
+        },
+        {
+          "risk": "dynamic-typing",
+          "severity": "medium",
+          "count": 21,
+          "samples": [
+            "workflows/app_g_postprocess.py:86",
+            "workflows/calc_soil_surface_temp.py:93",
+            "workflows/coeff_check.py:87"
+          ]
+        },
+        {
+          "risk": "division-semantics",
+          "severity": "medium",
+          "count": 14,
+          "samples": [
+            "workflows/calc_soil_surface_temp.py:128",
+            "workflows/calc_soil_surface_temp.py:140",
+            "workflows/calc_soil_surface_temp.py:167"
+          ]
+        },
+        {
+          "risk": "class-inheritance",
+          "severity": "medium",
+          "count": 12,
+          "samples": [
+            "workflows/app_g_postprocess.py:63",
+            "workflows/calc_soil_surface_temp.py:64",
+            "workflows/calc_soil_surface_temp.py:70"
+          ]
+        },
+        {
+          "risk": "exceptions",
+          "severity": "low",
+          "count": 13,
+          "samples": [
+            "workflows/calc_soil_surface_temp.py:123",
+            "workflows/calc_soil_surface_temp.py:153",
+            "workflows/convert_input_format.py:125"
+          ]
+        }
+      ],
+      "internal_deps": [],
+      "workspace_deps": [],
+      "external_deps": [
+        "eplaunch",
+        "pyenergyplus"
+      ],
+      "direct_tests": 0,
+      "fan_in": 0,
+      "density": 2.8,
+      "priority": 24,
+      "exports": 14,
+      "bridgeable": 0,
+      "notes": [
+        "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+        "2 PyPI dependencies not in the crate table: check them by hand.",
+        "Leaf: imports no other unit."
+      ]
+    }
+  ],
+  "start_here": [
+    "mojo/oracles/psychrometrics/",
+    "src/Transition/",
+    "third_party/eigen/scripts/",
+    "doc/cmake/",
+    "scripts/package_tests/",
+    "third_party/eigen/debug/gdb/",
+    "third_party/gtest/googlemock/scripts/",
+    "testfiles/API/",
+    "third_party/re2/re2/",
+    "cmake/"
+  ],
+  "dependencies": [
+    {
+      "name": "pyenergyplus",
+      "used_by": 6,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "gtk",
+      "used_by": 3,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "sets",
+      "used_by": 2,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "urllib2",
+      "used_by": 2,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "--builtin--",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "auditor",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "base-hook",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "common",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "cookielib",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "energyplus-api-helpers",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "energyplus-regressions",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "energypluspath",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "energyplusthread",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "eplaunch",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "filetypes",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "fuse-gtest-files",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "git",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "gobject",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "idd-parser",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "idd-parser-library",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "idf-parser-library",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "idf-summary-class",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "international",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "licensetext",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "matplotlib",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "md5",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "modify-schema",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "packaging",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "settings",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "six",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "tabulate",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "this-does-not-exist",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "unicode",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "urlparse",
+      "used_by": 1,
+      "replacement": null,
+      "fit": "unknown",
+      "note": ""
+    },
+    {
+      "name": "bs4",
+      "used_by": 1,
+      "replacement": "python:bs4",
+      "fit": "good",
+      "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+    },
+    {
+      "name": "numpy",
+      "used_by": 1,
+      "replacement": "python:numpy",
+      "fit": "good",
+      "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+    },
+    {
+      "name": "pandas",
+      "used_by": 1,
+      "replacement": "python:pandas",
+      "fit": "good",
+      "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+    },
+    {
+      "name": "requests",
+      "used_by": 1,
+      "replacement": "python:requests",
+      "fit": "good",
+      "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+    },
+    {
+      "name": "tqdm",
+      "used_by": 1,
+      "replacement": "python:tqdm",
+      "fit": "good",
+      "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+    }
+  ],
+  "whole_app": {
+    "shape": "cli",
+    "entry_points": [
+      {
+        "kind": "cli",
+        "path": "cmake/PythonFixUpTclTk.py",
+        "evidence": "`if __name__ == \"__main__\"` at cmake/PythonFixUpTclTk.py:102"
+      },
+      {
+        "kind": "cli",
+        "path": "cmake/PythonInstallCLITools.py",
+        "evidence": "`if __name__ == \"__main__\"` at cmake/PythonInstallCLITools.py:89"
+      },
+      {
+        "kind": "cli",
+        "path": "cmake/ReverseDDPostProcess.py",
+        "evidence": "`if __name__ == \"__main__\"` at cmake/ReverseDDPostProcess.py:172"
+      },
+      {
+        "kind": "cli",
+        "path": "doc/cmake/build_search_index.py",
+        "evidence": "`if __name__ == \"__main__\"` at doc/cmake/build_search_index.py:85"
+      },
+      {
+        "kind": "cli",
+        "path": "doc/cmake/fix_chunked_html.py",
+        "evidence": "`if __name__ == \"__main__\"` at doc/cmake/fix_chunked_html.py:246"
+      },
+      {
+        "kind": "cli",
+        "path": "doc/tools/parse_ems_actuators.py",
+        "evidence": "`if __name__ == \"__main__\"` at doc/tools/parse_ems_actuators.py:292"
+      },
+      {
+        "kind": "cli",
+        "path": "doc/tools/parse_latex_log.py",
+        "evidence": "`if __name__ == \"__main__\"` at doc/tools/parse_latex_log.py:514"
+      },
+      {
+        "kind": "cli",
+        "path": "idd/schema/generate_epJSON_schema.py",
+        "evidence": "`if __name__ == \"__main__\"` at idd/schema/generate_epJSON_schema.py:99"
+      },
+      {
+        "kind": "cli",
+        "path": "mojo/oracles/psychrometrics/gen.py",
+        "evidence": "`if __name__ == \"__main__\"` at mojo/oracles/psychrometrics/gen.py:174"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/adjust_ctests_costs.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/adjust_ctests_costs.py:269"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/analyze_state.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/analyze_state.py:179"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/build_regression_summary.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/build_regression_summary.py:98"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_constexpr.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_constexpr.py:501"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_error_summary_increment.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_error_summary_increment.py:426"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_for_bom_in_idfs.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_for_bom_in_idfs.py:96"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_for_c_style_comments.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_for_c_style_comments.py:98"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_for_enum_scope_usage.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_for_enum_scope_usage.py:384"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_for_malformed_enums.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_for_malformed_enums.py:375"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_for_switch_case_parentheses.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_for_switch_case_parentheses.py:99"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_for_tabs.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_for_tabs.py:98"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_format_strings.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_format_strings.py:446"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_non_utf8.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_non_utf8.py:159"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/check_stray_fields_in_idd.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/check_stray_fields_in_idd.py:118"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/colorize_cppcheck_results.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/colorize_cppcheck_results.py:145"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/compare_output_reports.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/compare_output_reports.py:225"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/ensure_unique_html_tables.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/ensure_unique_html_tables.py:115"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/find_byref_bool_override.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/find_byref_bool_override.py:582"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/find_included_cc_files.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/find_included_cc_files.py:101"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/gha_regressions.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/gha_regressions.py:576"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/license-check.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/license-check.py:159"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/license-update.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/license-update.py:179"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/licensetext.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/licensetext.py:456"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/make_pretty.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/make_pretty.py:161"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/update_gha_actions.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/update_gha_actions.py:133"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/update_nist_escalation.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/update_nist_escalation.py:271"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/validate_idd_units.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/validate_idd_units.py:149"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/verify_idfs_in_cmake.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/verify_idfs_in_cmake.py:137"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/dev/verify_signature.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/dev/verify_signature.py:265"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/diagnostics/afn_auditor.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/diagnostics/afn_auditor.py:435"
+      },
+      {
+        "kind": "cli",
+        "path": "scripts/package_tests/runner.py",
+        "evidence": "`if __name__ == \"__main__\"` at scripts/package_tests/runner.py:299"
+      },
+      {
+        "kind": "cli",
+        "path": "src/EnergyPlus/api/plugin_tester.py",
+        "evidence": "`if __name__ == \"__main__\"` at src/EnergyPlus/api/plugin_tester.py:292"
+      },
+      {
+        "kind": "cli",
+        "path": "src/Transition/transition_coil_heating_gas.py",
+        "evidence": "`if __name__ == \"__main__\"` at src/Transition/transition_coil_heating_gas.py:100"
+      },
+      {
+        "kind": "cli",
+        "path": "testfiles/API/tk_gui_demonstration.py",
+        "evidence": "`if __name__ == \"__main__\"` at testfiles/API/tk_gui_demonstration.py:124"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googlemock/scripts/fuse_gmock_files.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googlemock/scripts/fuse_gmock_files.py:255"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googlemock/scripts/generator/cpp/ast.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googlemock/scripts/generator/cpp/ast.py:1772"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py:246"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googlemock/scripts/generator/cpp/tokenize.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googlemock/scripts/generator/cpp/tokenize.py:270"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googlemock/scripts/generator/gmock_gen.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googlemock/scripts/generator/gmock_gen.py:23"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googletest/scripts/fuse_gtest_files.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googletest/scripts/fuse_gtest_files.py:252"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googletest/scripts/gen_gtest_pred_impl.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googletest/scripts/gen_gtest_pred_impl.py:732"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googletest/scripts/release_docs.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googletest/scripts/release_docs.py:157"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googletest/scripts/run_with_path.py",
+        "evidence": "`if __name__ == \"__main__\"` at third_party/gtest/googletest/scripts/run_with_path.py:31"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googletest/scripts/upload.py",
+        "evidence": "`if __name__ == \"__main__\"` at third_party/gtest/googletest/scripts/upload.py:1401"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/gtest/googletest/scripts/upload_gtest.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/gtest/googletest/scripts/upload_gtest.py:77"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/re2/benchlog/benchplot.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/re2/benchlog/benchplot.py:83"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/re2/re2/make_unicode_casefold.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/re2/re2/make_unicode_casefold.py:150"
+      },
+      {
+        "kind": "cli",
+        "path": "third_party/re2/re2/make_unicode_groups.py",
+        "evidence": "`if __name__ == '__main__'` at third_party/re2/re2/make_unicode_groups.py:116"
+      }
+    ],
+    "dependencies": [
+      {
+        "name": "pyenergyplus",
+        "declared": false,
+        "used_by": 6,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "gtk",
+        "declared": false,
+        "used_by": 3,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "sets",
+        "declared": false,
+        "used_by": 2,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "urllib2",
+        "declared": false,
+        "used_by": 2,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "--builtin--",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "auditor",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "base-hook",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "common",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "cookielib",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "energyplus-api-helpers",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "energyplus-regressions",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "energypluspath",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "energyplusthread",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "eplaunch",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "filetypes",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "fuse-gtest-files",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "git",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "gobject",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "idd-parser",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "idd-parser-library",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "idf-parser-library",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "idf-summary-class",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "international",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "licensetext",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "matplotlib",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "md5",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "modify-schema",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "packaging",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "settings",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "six",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "tabulate",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "this-does-not-exist",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "unicode",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "urlparse",
+        "declared": false,
+        "used_by": 1,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "wheel",
+        "declared": true,
+        "used_by": 0,
+        "replacement": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "bs4",
+        "declared": false,
+        "used_by": 1,
+        "replacement": "python:bs4",
+        "fit": "good",
+        "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+      },
+      {
+        "name": "numpy",
+        "declared": false,
+        "used_by": 1,
+        "replacement": "python:numpy",
+        "fit": "good",
+        "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+      },
+      {
+        "name": "pandas",
+        "declared": false,
+        "used_by": 1,
+        "replacement": "python:pandas",
+        "fit": "good",
+        "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+      },
+      {
+        "name": "requests",
+        "declared": false,
+        "used_by": 1,
+        "replacement": "python:requests",
+        "fit": "good",
+        "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+      },
+      {
+        "name": "tqdm",
+        "declared": false,
+        "used_by": 1,
+        "replacement": "python:tqdm",
+        "fit": "good",
+        "note": "The same library through CPython interop: a lifted binary still needs CPython and the package."
+      }
+    ],
+    "pieces": [
+      {
+        "wave": 0,
+        "units": [
+          "cmake/"
+        ],
+        "loc": 613,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "cmake/codesign_doc/"
+        ],
+        "loc": 178,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "doc/cmake/"
+        ],
+        "loc": 283,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "doc/readthedocs/sphinx/"
+        ],
+        "loc": 266,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "doc/tools/"
+        ],
+        "loc": 2121,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "idd/schema/"
+        ],
+        "loc": 1262,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "mojo/oracles/psychrometrics/"
+        ],
+        "loc": 276,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "scripts/dev/"
+        ],
+        "loc": 7773,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "scripts/diagnostics/"
+        ],
+        "loc": 514,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "scripts/package_tests/"
+        ],
+        "loc": 275,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "scripts/package_tests/ep_testing/"
+        ],
+        "loc": 93,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "src/EnergyPlus/api/"
+        ],
+        "loc": 3458,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "src/Transition/"
+        ],
+        "loc": 278,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "testfiles/"
+        ],
+        "loc": 4725,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "testfiles/API/"
+        ],
+        "loc": 530,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/EP-Launch-Lite/EPLaunchLite/"
+        ],
+        "loc": 673,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/eigen/debug/gdb/"
+        ],
+        "loc": 163,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/eigen/scripts/"
+        ],
+        "loc": 62,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/gtest/googlemock/scripts/"
+        ],
+        "loc": 197,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/gtest/googlemock/scripts/generator/"
+        ],
+        "loc": 25,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/gtest/googlemock/scripts/generator/cpp/"
+        ],
+        "loc": 2031,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/gtest/googletest/scripts/"
+        ],
+        "loc": 2312,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/re2/benchlog/"
+        ],
+        "loc": 70,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "third_party/re2/re2/"
+        ],
+        "loc": 451,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "tst/EnergyPlus/api/"
+        ],
+        "loc": 721,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "tst/EnergyPlus/api/TestRuntimeReleasesTheGIL/"
+        ],
+        "loc": 55,
+        "tangled": false
+      },
+      {
+        "wave": 0,
+        "units": [
+          "workflows/"
+        ],
+        "loc": 1487,
+        "tangled": false
+      },
+      {
+        "wave": 1,
+        "units": [
+          "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/"
+        ],
+        "loc": 274,
+        "tangled": false
+      },
+      {
+        "wave": 1,
+        "units": [
+          "third_party/EP-Launch-Lite/EP-Launch-Lite.py"
+        ],
+        "loc": 15,
+        "tangled": false
+      }
+    ],
+    "decisions": [
+      {
+        "id": "D1",
+        "topic": "shape",
+        "question": "The app is a cli, entered through cmake/PythonFixUpTclTk.py, cmake/PythonInstallCLITools.py, cmake/ReverseDDPostProcess.py, doc/cmake/build_search_index.py, doc/cmake/fix_chunked_html.py, doc/tools/parse_ems_actuators.py, doc/tools/parse_latex_log.py, idd/schema/generate_epJSON_schema.py, mojo/oracles/psychrometrics/gen.py, scripts/dev/adjust_ctests_costs.py, scripts/dev/analyze_state.py, scripts/dev/build_regression_summary.py, scripts/dev/check_constexpr.py, scripts/dev/check_error_summary_increment.py, scripts/dev/check_for_bom_in_idfs.py, scripts/dev/check_for_c_style_comments.py, scripts/dev/check_for_enum_scope_usage.py, scripts/dev/check_for_malformed_enums.py, scripts/dev/check_for_switch_case_parentheses.py, scripts/dev/check_for_tabs.py, scripts/dev/check_format_strings.py, scripts/dev/check_non_utf8.py, scripts/dev/check_stray_fields_in_idd.py, scripts/dev/colorize_cppcheck_results.py, scripts/dev/compare_output_reports.py, scripts/dev/ensure_unique_html_tables.py, scripts/dev/find_byref_bool_override.py, scripts/dev/find_included_cc_files.py, scripts/dev/gha_regressions.py, scripts/dev/license-check.py, scripts/dev/license-update.py, scripts/dev/licensetext.py, scripts/dev/make_pretty.py, scripts/dev/update_gha_actions.py, scripts/dev/update_nist_escalation.py, scripts/dev/validate_idd_units.py, scripts/dev/verify_idfs_in_cmake.py, scripts/dev/verify_signature.py, scripts/diagnostics/afn_auditor.py, scripts/package_tests/runner.py, src/EnergyPlus/api/plugin_tester.py, src/Transition/transition_coil_heating_gas.py, testfiles/API/tk_gui_demonstration.py, third_party/gtest/googlemock/scripts/fuse_gmock_files.py, third_party/gtest/googlemock/scripts/generator/cpp/ast.py, third_party/gtest/googlemock/scripts/generator/cpp/gmock_class.py, third_party/gtest/googlemock/scripts/generator/cpp/tokenize.py, third_party/gtest/googlemock/scripts/generator/gmock_gen.py, third_party/gtest/googletest/scripts/fuse_gtest_files.py, third_party/gtest/googletest/scripts/gen_gtest_pred_impl.py, third_party/gtest/googletest/scripts/release_docs.py, third_party/gtest/googletest/scripts/run_with_path.py, third_party/gtest/googletest/scripts/upload.py, third_party/gtest/googletest/scripts/upload_gtest.py, third_party/re2/benchlog/benchplot.py, third_party/re2/re2/make_unicode_casefold.py, third_party/re2/re2/make_unicode_groups.py. Port every entry point, in that shape?",
+        "recommendation": "Yes: a clap front door (`app front-door`) takes every command over first"
+      },
+      {
+        "id": "D2",
+        "topic": "blocked bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/",
+        "question": "bin/EP-Launch-Lite/EP-Launch-Lite.app/Contents/Resources/ is blocked: Uses dynamic code (eval, new Function or computed imports). Rework that part in Rust, or keep the unit outside?",
+        "recommendation": "Research the blocker first; then port it with the piece that uses it"
+      },
+      {
+        "id": "D3",
+        "topic": "dependency pyenergyplus",
+        "question": "What replaces pyenergyplus in Mojo (used by 6 units): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/pyenergyplus.md before porting what uses it"
+      },
+      {
+        "id": "D4",
+        "topic": "dependency gtk",
+        "question": "What replaces gtk in Mojo (used by 3 units): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/gtk.md before porting what uses it"
+      },
+      {
+        "id": "D5",
+        "topic": "dependency sets",
+        "question": "What replaces sets in Mojo (used by 2 units): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/sets.md before porting what uses it"
+      },
+      {
+        "id": "D6",
+        "topic": "dependency urllib2",
+        "question": "What replaces urllib2 in Mojo (used by 2 units): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/urllib2.md before porting what uses it"
+      },
+      {
+        "id": "D7",
+        "topic": "dependency --builtin--",
+        "question": "What replaces --builtin-- in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/--builtin--.md before porting what uses it"
+      },
+      {
+        "id": "D8",
+        "topic": "dependency auditor",
+        "question": "What replaces auditor in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/auditor.md before porting what uses it"
+      },
+      {
+        "id": "D9",
+        "topic": "dependency base-hook",
+        "question": "What replaces base-hook in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/base-hook.md before porting what uses it"
+      },
+      {
+        "id": "D10",
+        "topic": "dependency common",
+        "question": "What replaces common in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/common.md before porting what uses it"
+      },
+      {
+        "id": "D11",
+        "topic": "dependency cookielib",
+        "question": "What replaces cookielib in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/cookielib.md before porting what uses it"
+      },
+      {
+        "id": "D12",
+        "topic": "dependency energyplus-api-helpers",
+        "question": "What replaces energyplus-api-helpers in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/energyplus-api-helpers.md before porting what uses it"
+      },
+      {
+        "id": "D13",
+        "topic": "dependency energyplus-regressions",
+        "question": "What replaces energyplus-regressions in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/energyplus-regressions.md before porting what uses it"
+      },
+      {
+        "id": "D14",
+        "topic": "dependency energypluspath",
+        "question": "What replaces energypluspath in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/energypluspath.md before porting what uses it"
+      },
+      {
+        "id": "D15",
+        "topic": "dependency energyplusthread",
+        "question": "What replaces energyplusthread in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/energyplusthread.md before porting what uses it"
+      },
+      {
+        "id": "D16",
+        "topic": "dependency eplaunch",
+        "question": "What replaces eplaunch in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/eplaunch.md before porting what uses it"
+      },
+      {
+        "id": "D17",
+        "topic": "dependency filetypes",
+        "question": "What replaces filetypes in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/filetypes.md before porting what uses it"
+      },
+      {
+        "id": "D18",
+        "topic": "dependency fuse-gtest-files",
+        "question": "What replaces fuse-gtest-files in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/fuse-gtest-files.md before porting what uses it"
+      },
+      {
+        "id": "D19",
+        "topic": "dependency git",
+        "question": "What replaces git in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/git.md before porting what uses it"
+      },
+      {
+        "id": "D20",
+        "topic": "dependency gobject",
+        "question": "What replaces gobject in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/gobject.md before porting what uses it"
+      },
+      {
+        "id": "D21",
+        "topic": "dependency idd-parser",
+        "question": "What replaces idd-parser in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/idd-parser.md before porting what uses it"
+      },
+      {
+        "id": "D22",
+        "topic": "dependency idd-parser-library",
+        "question": "What replaces idd-parser-library in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/idd-parser-library.md before porting what uses it"
+      },
+      {
+        "id": "D23",
+        "topic": "dependency idf-parser-library",
+        "question": "What replaces idf-parser-library in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/idf-parser-library.md before porting what uses it"
+      },
+      {
+        "id": "D24",
+        "topic": "dependency idf-summary-class",
+        "question": "What replaces idf-summary-class in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/idf-summary-class.md before porting what uses it"
+      },
+      {
+        "id": "D25",
+        "topic": "dependency international",
+        "question": "What replaces international in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/international.md before porting what uses it"
+      },
+      {
+        "id": "D26",
+        "topic": "dependency licensetext",
+        "question": "What replaces licensetext in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/licensetext.md before porting what uses it"
+      },
+      {
+        "id": "D27",
+        "topic": "dependency matplotlib",
+        "question": "What replaces matplotlib in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/matplotlib.md before porting what uses it"
+      },
+      {
+        "id": "D28",
+        "topic": "dependency md5",
+        "question": "What replaces md5 in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/md5.md before porting what uses it"
+      },
+      {
+        "id": "D29",
+        "topic": "dependency modify-schema",
+        "question": "What replaces modify-schema in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/modify-schema.md before porting what uses it"
+      },
+      {
+        "id": "D30",
+        "topic": "dependency packaging",
+        "question": "What replaces packaging in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/packaging.md before porting what uses it"
+      },
+      {
+        "id": "D31",
+        "topic": "dependency settings",
+        "question": "What replaces settings in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/settings.md before porting what uses it"
+      },
+      {
+        "id": "D32",
+        "topic": "dependency six",
+        "question": "What replaces six in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/six.md before porting what uses it"
+      },
+      {
+        "id": "D33",
+        "topic": "dependency tabulate",
+        "question": "What replaces tabulate in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/tabulate.md before porting what uses it"
+      },
+      {
+        "id": "D34",
+        "topic": "dependency this-does-not-exist",
+        "question": "What replaces this-does-not-exist in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/this-does-not-exist.md before porting what uses it"
+      },
+      {
+        "id": "D35",
+        "topic": "dependency unicode",
+        "question": "What replaces unicode in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/unicode.md before porting what uses it"
+      },
+      {
+        "id": "D36",
+        "topic": "dependency urlparse",
+        "question": "What replaces urlparse in Mojo (used by 1 unit): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/urlparse.md before porting what uses it"
+      },
+      {
+        "id": "D37",
+        "topic": "dependency wheel",
+        "question": "What replaces wheel in Mojo (declared, no unit imports it): a stdlib module, a pixi package or a Python module?",
+        "recommendation": "Research it against primary sources into mojo/research/wheel.md before porting what uses it"
+      }
+    ]
+  }
+}

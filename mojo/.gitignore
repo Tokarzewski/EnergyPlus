@@ -1,0 +1,4 @@
+.pixi/
+# Built from an EnergyPlus build by oracles/<unit>/build_oracle.sh
+oracles/*/oracle/*.so
+__pycache__/

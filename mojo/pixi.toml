@@ -1,0 +1,9 @@
+# The Mojo the EnergyPlus port builds with: the same pin mojo-anything v0.1.0 writes into
+# every unit it bridges (each unit under mojo/ also has its own generated pixi.toml).
+[workspace]
+name = "energyplus-mojo"
+channels = ["https://conda.modular.com/max", "conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+mojo = "==1.2.0"

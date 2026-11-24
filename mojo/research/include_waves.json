@@ -1,0 +1,1097 @@
+[
+ {
+  "wave": 0,
+  "units": [
+   "InputProcessing/CsvParser"
+  ],
+  "lines": 586,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/Enums"
+  ],
+  "lines": 394,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Geometry/Vector3D"
+  ],
+  "lines": 272,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Geometry/Vector2D"
+  ],
+  "lines": 246,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "InputProcessing/InputValidation"
+  ],
+  "lines": 233,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Formatters"
+  ],
+  "lines": 222,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "fenv_missing"
+  ],
+  "lines": 215,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "InputProcessing/DataStorage"
+  ],
+  "lines": 151,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "FromChars"
+  ],
+  "lines": 125,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "PlantComponent"
+  ],
+  "lines": 105,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "WindowsGuiLauncher"
+  ],
+  "lines": 97,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "FilledArray"
+  ],
+  "lines": 89,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/SplitterData"
+  ],
+  "lines": 78,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/MixerData"
+  ],
+  "lines": 78,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/LoopSidePumpInformation"
+  ],
+  "lines": 77,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/PlantConvergencePoint"
+  ],
+  "lines": 76,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Platform"
+  ],
+  "lines": 74,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "api/EnergyPlusAPI"
+  ],
+  "lines": 71,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/Connection"
+  ],
+  "lines": 70,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Plant/ConnectedLoopData"
+  ],
+  "lines": 70,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "api/TypeDefs"
+  ],
+  "lines": 69,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Data/BaseData"
+  ],
+  "lines": 66,
+  "includes": []
+ },
+ {
+  "wave": 0,
+  "units": [
+   "Shape"
+  ],
+  "lines": 65,
+  "includes": []
+ },
+ {
+  "wave": 1,
+  "units": [
+   "InputProcessing/IdfParser"
+  ],
+  "lines": 971,
+  "includes": [
+   "FromChars"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "Geometry/Plane"
+  ],
+  "lines": 322,
+  "includes": [
+   "Geometry/Vector3D",
+   "Platform",
+   "api/TypeDefs"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "PsychCacheData"
+  ],
+  "lines": 206,
+  "includes": [
+   "Data/BaseData"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "Timer"
+  ],
+  "lines": 202,
+  "includes": [
+   "api/TypeDefs"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "StringUtilities"
+  ],
+  "lines": 178,
+  "includes": [
+   "FromChars"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "EnergyPlus"
+  ],
+  "lines": 154,
+  "includes": [
+   "api/TypeDefs"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "Plant/PlantLocation"
+  ],
+  "lines": 102,
+  "includes": [
+   "Plant/Enums"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "HVACSystemRootFindingAlgorithm"
+  ],
+  "lines": 92,
+  "includes": [
+   "Data/BaseData"
+  ]
+ },
+ {
+  "wave": 1,
+  "units": [
+   "Plant/CallingOrder"
+  ],
+  "lines": 71,
+  "includes": [
+   "Plant/Enums"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataGlobalConstants"
+  ],
+  "lines": 628,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "ConvectionConstants"
+  ],
+  "lines": 581,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataVectorTypes"
+  ],
+  "lines": 551,
+  "includes": [
+   "EnergyPlus",
+   "Geometry/Vector3D"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "EPVector"
+  ],
+  "lines": 357,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "TARCOGParams"
+  ],
+  "lines": 234,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataRootFinder"
+  ],
+  "lines": 164,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataErrorTracking"
+  ],
+  "lines": 145,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataHVACControllers"
+  ],
+  "lines": 138,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataShadowingCombinations"
+  ],
+  "lines": 102,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataHVACSystems"
+  ],
+  "lines": 98,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataReportingFlags"
+  ],
+  "lines": 97,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataMoistureBalance"
+  ],
+  "lines": 96,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataMoistureBalanceEMPD"
+  ],
+  "lines": 95,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataTimings"
+  ],
+  "lines": 95,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataIPShortCuts"
+  ],
+  "lines": 86,
+  "includes": [
+   "Data/BaseData",
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "TARCOGGassesParams"
+  ],
+  "lines": 80,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataConversions"
+  ],
+  "lines": 76,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataDElight"
+  ],
+  "lines": 73,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 2,
+  "units": [
+   "DataPrecisionGlobals"
+  ],
+  "lines": 66,
+  "includes": [
+   "EnergyPlus"
+  ]
+ },
+ {
+  "wave": 3,
+  "units": [
+   "DataBSDFWindow"
+  ],
+  "lines": 383,
+  "includes": [
+   "Data/BaseData",
+   "DataVectorTypes",
+   "EPVector",
+   "EnergyPlus",
+   "Geometry/Vector3D"
+  ]
+ },
+ {
+  "wave": 4,
+  "units": [
+   "AirLoopHVACDOAS",
+   "AirTerminalUnit",
+   "Autosizing/All_Simple_Sizing",
+   "Autosizing/Base",
+   "Autosizing/BaseSizerWithFanHeatInputs",
+   "Autosizing/BaseSizerWithScalableInputs",
+   "Autosizing/CoolingAirFlowSizing",
+   "Autosizing/CoolingCapacitySizing",
+   "Autosizing/CoolingSHRSizing",
+   "Autosizing/CoolingWaterDesAirInletHumRatSizing",
+   "Autosizing/CoolingWaterDesAirInletTempSizing",
+   "Autosizing/CoolingWaterDesAirOutletHumRatSizing",
+   "Autosizing/CoolingWaterDesAirOutletTempSizing",
+   "Autosizing/CoolingWaterDesWaterInletTempSizing",
+   "Autosizing/CoolingWaterNumofTubesPerRowSizing",
+   "Autosizing/CoolingWaterflowSizing",
+   "Autosizing/HeatingAirFlowSizing",
+   "Autosizing/HeatingAirflowUASizing",
+   "Autosizing/HeatingCapacitySizing",
+   "Autosizing/HeatingWaterDesAirInletHumRatSizing",
+   "Autosizing/HeatingWaterDesAirInletTempSizing",
+   "Autosizing/HeatingWaterDesCoilLoadUsedForUASizing",
+   "Autosizing/HeatingWaterDesCoilWaterVolFlowUsedForUASizing",
+   "Autosizing/HeatingWaterflowSizing",
+   "Autosizing/SystemAirFlowSizing",
+   "Autosizing/WaterHeatingCapacitySizing",
+   "Autosizing/WaterHeatingCoilUASizing",
+   "BaseboardElectric",
+   "BaseboardRadiator",
+   "BoilerSteam",
+   "Boilers",
+   "BranchInputManager",
+   "BranchNodeConnections",
+   "CTElectricGenerator",
+   "ChilledCeilingPanelSimple",
+   "ChillerAbsorption",
+   "ChillerElectricASHRAE205",
+   "ChillerElectricEIR",
+   "ChillerExhaustAbsorption",
+   "ChillerGasAbsorption",
+   "ChillerIndirectAbsorption",
+   "ChillerReformulatedEIR",
+   "Coils/CoilCoolingDX",
+   "Coils/CoilCoolingDXAshrae205Performance",
+   "Coils/CoilCoolingDXCurveFitOperatingMode",
+   "Coils/CoilCoolingDXCurveFitPerformance",
+   "Coils/CoilCoolingDXCurveFitSpeed",
+   "Coils/CoilCoolingDXPerformanceBase",
+   "CommandLineInterface",
+   "CondenserLoopTowers",
+   "Construction",
+   "ConstructionAssignmentSet",
+   "ConvectionCoefficients",
+   "CoolTower",
+   "CostEstimateManager",
+   "CrossVentMgr",
+   "CurveManager",
+   "DElightManagerF",
+   "DXCoils",
+   "DXFEarClipping",
+   "Data/CommonIncludes",
+   "DataAirLoop",
+   "DataAirSystems",
+   "DataBranchAirLoopPlant",
+   "DataBranchNodeConnections",
+   "DataContaminantBalance",
+   "DataConvergParams",
+   "DataDaylighting",
+   "DataDaylightingDevices",
+   "DataDefineEquip",
+   "DataEnvironment",
+   "DataGenerators",
+   "DataGlobals",
+   "DataHVACGlobals",
+   "DataHeatBalFanSys",
+   "DataHeatBalSurface",
+   "DataHeatBalance",
+   "DataLoopNode",
+   "DataOutputs",
+   "DataPhotovoltaics",
+   "DataRoomAirModel",
+   "DataRuntimeLanguage",
+   "DataSizing",
+   "DataStringGlobals",
+   "DataSurfaceColors",
+   "DataSurfaceLists",
+   "DataSurfaces",
+   "DataSystemVariables",
+   "DataViewFactorInformation",
+   "DataWater",
+   "DataWindowEquivalentLayer",
+   "DataZoneControls",
+   "DataZoneEnergyDemands",
+   "DataZoneEquipment",
+   "DaylightingDevices",
+   "DaylightingManager",
+   "DemandManager",
+   "DesiccantDehumidifiers",
+   "DisplacementVentMgr",
+   "DisplayRoutines",
+   "DualDuct",
+   "DuctLoss",
+   "EMSManager",
+   "EarthTube",
+   "EcoRoofManager",
+   "EconomicLifeCycleCost",
+   "EconomicTariff",
+   "ElectricBaseboardRadiator",
+   "ElectricPowerServiceManager",
+   "EnergyPlusLogger",
+   "EvaporativeCoolers",
+   "EvaporativeFluidCoolers",
+   "ExhaustAirSystemManager",
+   "ExtendedHeatIndex",
+   "ExteriorEnergyUse",
+   "ExternalInterface",
+   "FanCoilUnits",
+   "Fans",
+   "FaultsManager",
+   "FileSystem",
+   "FluidCoolers",
+   "FluidProperties",
+   "FuelCellElectricGenerator",
+   "Furnaces",
+   "General",
+   "GeneralRoutines",
+   "GeneratorDynamicsManager",
+   "GeneratorFuelSupply",
+   "GlobalNames",
+   "GroundHeatExchangers/Base",
+   "GroundHeatExchangers/BoreholeArray",
+   "GroundHeatExchangers/BoreholeSingle",
+   "GroundHeatExchangers/Properties",
+   "GroundHeatExchangers/ResponseFactors",
+   "GroundHeatExchangers/Slinky",
+   "GroundHeatExchangers/State",
+   "GroundHeatExchangers/Vertical",
+   "GroundTemperatureModeling/BaseGroundTemperatureModel",
+   "GroundTemperatureModeling/FiniteDifferenceGroundTemperatureModel",
+   "GroundTemperatureModeling/GroundTemperatureModelManager",
+   "GroundTemperatureModeling/KusudaAchenbachGroundTemperatureModel",
+   "GroundTemperatureModeling/SiteBuildingSurfaceGroundTemperatures",
+   "GroundTemperatureModeling/SiteDeepGroundTemperatures",
+   "GroundTemperatureModeling/SiteFCFactorMethodGroundTemperatures",
+   "GroundTemperatureModeling/SiteShallowGroundTemperatures",
+   "GroundTemperatureModeling/XingGroundTemperatureModel",
+   "HVACControllers",
+   "HVACCooledBeam",
+   "HVACDXHeatPumpSystem",
+   "HVACDuct",
+   "HVACFourPipeBeam",
+   "HVACHXAssistedCoolingCoil",
+   "HVACInterfaceManager",
+   "HVACManager",
+   "HVACMultiSpeedHeatPump",
+   "HVACSingleDuctInduc",
+   "HVACSizingSimulationManager",
+   "HVACStandAloneERV",
+   "HVACUnitaryBypassVAV",
+   "HVACVariableRefrigerantFlow",
+   "HWBaseboardRadiator",
+   "HeatBalFiniteDiffManager",
+   "HeatBalanceAirManager",
+   "HeatBalanceHAMTManager",
+   "HeatBalanceIntRadExchange",
+   "HeatBalanceInternalHeatGains",
+   "HeatBalanceKivaManager",
+   "HeatBalanceManager",
+   "HeatBalanceSurfaceManager",
+   "HeatPumpWaterToWaterCOOLING",
+   "HeatPumpWaterToWaterHEATING",
+   "HeatPumpWaterToWaterSimple",
+   "HeatRecovery",
+   "HeatingCoils",
+   "HighTempRadiantSystem",
+   "Humidifiers",
+   "HybridEvapCoolingModel",
+   "HybridModel",
+   "HybridUnitaryAirConditioners",
+   "ICEngineElectricGenerator",
+   "IOFiles",
+   "IceThermalStorage",
+   "IndoorGreen",
+   "InputProcessing/InputProcessor",
+   "IntegratedHeatPump",
+   "InternalHeatGains",
+   "LowTempRadiantSystem",
+   "Material",
+   "MatrixDataManager",
+   "MicroCHPElectricGenerator",
+   "MicroturbineElectricGenerator",
+   "MixedAir",
+   "MixerComponent",
+   "MoistureBalanceEMPDManager",
+   "MundtSimMgr",
+   "NodeInputManager",
+   "NonZoneEquipmentManager",
+   "OutAirNodeManager",
+   "OutdoorAirUnit",
+   "OutputProcessor",
+   "OutputReportData",
+   "OutputReportPredefined",
+   "OutputReportTabular",
+   "OutputReportTabularAnnual",
+   "OutputReports",
+   "OutsideEnergySources",
+   "PCMThermalStorage",
+   "PVWatts",
+   "PackagedThermalStorageCoil",
+   "PhaseChangeModeling/HysteresisModel",
+   "PhotovoltaicThermalCollectors",
+   "Photovoltaics",
+   "PierceSurface",
+   "PipeHeatTransfer",
+   "Pipes",
+   "Plant/Branch",
+   "Plant/Component",
+   "Plant/DataPlant",
+   "Plant/EquipAndOperations",
+   "Plant/Loop",
+   "Plant/LoopSide",
+   "Plant/PlantManager",
+   "Plant/ReportBranchData",
+   "Plant/ReportCompData",
+   "Plant/ReportLoopData",
+   "Plant/Subcomponents",
+   "PlantCentralGSHP",
+   "PlantChillers",
+   "PlantComponentTemperatureSources",
+   "PlantCondLoopOperation",
+   "PlantHeatExchangerFluidToFluid",
+   "PlantLoadProfile",
+   "PlantLoopHeatPumpEIR",
+   "PlantPipingSystemsManager",
+   "PlantPressureSystem",
+   "PlantUtilities",
+   "PlantValves",
+   "PluginManager",
+   "PollutionModule",
+   "PondGroundHeatExchanger",
+   "PoweredInductionUnits",
+   "Psychrometrics",
+   "Pumps",
+   "PurchasedAirManager",
+   "PythonEngine",
+   "PythonHelpers",
+   "RefrigeratedCase",
+   "ReportCoilSelection",
+   "ResultsFramework",
+   "ReturnAirPathManager",
+   "RoomAirModelAirflowNetwork",
+   "RoomAirModelManager",
+   "RoomAirModelUserTempPattern",
+   "RootFinder",
+   "RuntimeLanguageProcessor",
+   "SQLiteProcedures",
+   "SZVAVModel",
+   "ScheduleManager",
+   "SetPointManager",
+   "SimAirServingZones",
+   "SimulationManager",
+   "SingleDuct",
+   "SizingAnalysisObjects",
+   "SizingManager",
+   "SolarCollectors",
+   "SolarReflectionManager",
+   "SolarShading",
+   "SplitterComponent",
+   "StandardRatings",
+   "SteamBaseboardRadiator",
+   "SteamCoils",
+   "SurfaceGeometry",
+   "SurfaceGroundHeatExchanger",
+   "SurfaceOctree",
+   "SwimmingPool",
+   "SystemAvailabilityManager",
+   "SystemReports",
+   "TARCOGArgs",
+   "TARCOGCommon",
+   "TARCOGDeflection",
+   "TARCOGGasses90",
+   "TARCOGMain",
+   "TARCOGOutput",
+   "TarcogShading",
+   "ThermalChimney",
+   "ThermalComfort",
+   "ThermalEN673Calc",
+   "ThermalISO15099Calc",
+   "TranspiredCollector",
+   "UFADManager",
+   "UnitHeater",
+   "UnitVentilator",
+   "UnitarySystem",
+   "UserDefinedComponents",
+   "UtilityRoutines",
+   "VariableSpeedCoils",
+   "Vectors",
+   "VentilatedSlab",
+   "WaterCoils",
+   "WaterManager",
+   "WaterThermalTanks",
+   "WaterToAirHeatPump",
+   "WaterToAirHeatPumpSimple",
+   "WaterUse",
+   "WeatherManager",
+   "WindTurbine",
+   "WindowAC",
+   "WindowComplexManager",
+   "WindowEquivalentLayer",
+   "WindowManager",
+   "WindowManagerExteriorData",
+   "WindowManagerExteriorOptical",
+   "WindowManagerExteriorThermal",
+   "WindowModel",
+   "ZoneAirLoopEquipmentManager",
+   "ZoneContaminantPredictorCorrector",
+   "ZoneDehumidifier",
+   "ZoneEquipmentManager",
+   "ZonePlenum",
+   "ZoneTempPredictorCorrector",
+   "api/EnergyPlusPgm",
+   "api/datatransfer",
+   "api/runtime",
+   "api/state"
+  ],
+  "lines": 791742,
+  "includes": [
+   "ConvectionConstants",
+   "Data/BaseData",
+   "DataBSDFWindow",
+   "DataConversions",
+   "DataDElight",
+   "DataErrorTracking",
+   "DataGlobalConstants",
+   "DataHVACControllers",
+   "DataHVACSystems",
+   "DataIPShortCuts",
+   "DataMoistureBalance",
+   "DataMoistureBalanceEMPD",
+   "DataPrecisionGlobals",
+   "DataReportingFlags",
+   "DataRootFinder",
+   "DataShadowingCombinations",
+   "DataTimings",
+   "DataVectorTypes",
+   "EPVector",
+   "EnergyPlus",
+   "FilledArray",
+   "Formatters",
+   "Geometry/Plane",
+   "Geometry/Vector2D",
+   "Geometry/Vector3D",
+   "HVACSystemRootFindingAlgorithm",
+   "InputProcessing/CsvParser",
+   "InputProcessing/DataStorage",
+   "InputProcessing/IdfParser",
+   "InputProcessing/InputValidation",
+   "Plant/CallingOrder",
+   "Plant/ConnectedLoopData",
+   "Plant/Connection",
+   "Plant/Enums",
+   "Plant/LoopSidePumpInformation",
+   "Plant/MixerData",
+   "Plant/PlantConvergencePoint",
+   "Plant/PlantLocation",
+   "Plant/SplitterData",
+   "PlantComponent",
+   "Platform",
+   "PsychCacheData",
+   "Shape",
+   "StringUtilities",
+   "TARCOGGassesParams",
+   "TARCOGParams",
+   "Timer",
+   "api/EnergyPlusAPI",
+   "api/TypeDefs",
+   "fenv_missing"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "AirflowNetwork/src/Solver"
+  ],
+  "lines": 14516,
+  "includes": [
+   "BranchNodeConnections",
+   "Coils/CoilCoolingDX",
+   "Construction",
+   "CurveManager",
+   "DXCoils",
+   "DataAirLoop",
+   "DataAirSystems",
+   "DataBranchNodeConnections",
+   "DataContaminantBalance",
+   "DataDefineEquip",
+   "DataEnvironment",
+   "DataHVACGlobals",
+   "DataHeatBalFanSys",
+   "DataHeatBalSurface",
+   "DataHeatBalance",
+   "DataLoopNode",
+   "DataRoomAirModel",
+   "DataSurfaces",
+   "DataZoneEquipment",
+   "EMSManager",
+   "Fans",
+   "General",
+   "GeneralRoutines",
+   "GlobalNames",
+   "HVACHXAssistedCoolingCoil",
+   "HVACStandAloneERV",
+   "HVACVariableRefrigerantFlow",
+   "HeatingCoils",
+   "InputProcessing/InputProcessor",
+   "MixedAir",
+   "NodeInputManager",
+   "OutAirNodeManager",
+   "OutputProcessor",
+   "Psychrometrics",
+   "RoomAirModelManager",
+   "ScheduleManager",
+   "SingleDuct",
+   "SplitterComponent",
+   "ThermalComfort",
+   "UnitarySystem",
+   "UtilityRoutines",
+   "WaterThermalTanks",
+   "WindowAC",
+   "ZoneDehumidifier",
+   "ZoneTempPredictorCorrector"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "AirflowNetwork/src/Elements"
+  ],
+  "lines": 4549,
+  "includes": [
+   "DataAirLoop",
+   "DataEnvironment",
+   "DataHVACGlobals",
+   "DataLoopNode",
+   "DataSurfaces"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "AirflowNetwork/include/AirflowNetwork/Elements"
+  ],
+  "lines": 1661,
+  "includes": [
+   "DataHVACGlobals",
+   "EPVector",
+   "ScheduleManager"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "AirflowNetwork/include/AirflowNetwork/Solver"
+  ],
+  "lines": 724,
+  "includes": [
+   "Data/BaseData",
+   "EPVector",
+   "EnergyPlus",
+   "SystemAvailabilityManager"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "api/func"
+  ],
+  "lines": 685,
+  "includes": [
+   "DataStringGlobals",
+   "FluidProperties",
+   "InputProcessing/IdfParser",
+   "InputProcessing/InputProcessor",
+   "InputProcessing/InputValidation",
+   "Psychrometrics",
+   "api/EnergyPlusAPI",
+   "api/TypeDefs",
+   "api/state"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "api/autosizing"
+  ],
+  "lines": 308,
+  "includes": [
+   "Autosizing/HeatingAirflowUASizing",
+   "DataSizing",
+   "api/EnergyPlusAPI",
+   "api/TypeDefs",
+   "api/state"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "AirflowNetwork/src/Properties"
+  ],
+  "lines": 195,
+  "includes": [
+   "General",
+   "UtilityRoutines"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "AirflowNetwork/include/AirflowNetwork/Properties"
+  ],
+  "lines": 138,
+  "includes": [
+   "Data/BaseData",
+   "DataGlobals",
+   "EnergyPlus",
+   "Psychrometrics"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "test_ep_as_library"
+  ],
+  "lines": 92,
+  "includes": [
+   "api/EnergyPlusPgm",
+   "api/state"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "Plant/MeterData"
+  ],
+  "lines": 81,
+  "includes": [
+   "OutputProcessor",
+   "SystemReports"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "DataStringGlobals.in"
+  ],
+  "lines": 71,
+  "includes": [
+   "DataStringGlobals"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "DataComplexFenestration"
+  ],
+  "lines": 67,
+  "includes": [
+   "DataGlobals",
+   "EnergyPlus",
+   "TARCOGGassesParams",
+   "TARCOGParams"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "ConfiguredFunctions"
+  ],
+  "lines": 62,
+  "includes": [
+   "FileSystem"
+  ]
+ },
+ {
+  "wave": 5,
+  "units": [
+   "main"
+  ],
+  "lines": 62,
+  "includes": [
+   "api/EnergyPlusPgm"
+  ]
+ },
+ {
+  "wave": 6,
+  "units": [
+   "ConfiguredFunctions.in"
+  ],
+  "lines": 63,
+  "includes": [
+   "ConfiguredFunctions"
+  ]
+ }
+]
