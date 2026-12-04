@@ -1,0 +1,1594 @@
+{
+  "schema": "mojo-anything/bridge@1",
+  "root": "../oracles/psychrometrics/facade",
+  "unit": "psychrometrics.cc",
+  "language": "cpp",
+  "kind": "c-abi",
+  "crate_name": "psychrometrics-mojo",
+  "exports": [
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhoAirFnPbTdbW",
+      "file": "psychrometrics.cc",
+      "line": 24,
+      "params": [
+        {
+          "name": "pb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dw",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhoAirFnPbTdbW(double pb, double tdb, double dw)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhoAirFnPbTdbW_state",
+      "file": "psychrometrics.cc",
+      "line": 29,
+      "params": [
+        {
+          "name": "pb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dw",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhoAirFnPbTdbW_state(double pb, double tdb, double dw)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhoAirFnPbTdbW_fast",
+      "file": "psychrometrics.cc",
+      "line": 34,
+      "params": [
+        {
+          "name": "pb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dw",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhoAirFnPbTdbW_fast(double pb, double tdb, double dw)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyHfgAirFnWTdb",
+      "file": "psychrometrics.cc",
+      "line": 39,
+      "params": [
+        {
+          "name": "w",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "T",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyHfgAirFnWTdb(double w, double T)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyHgAirFnWTdb",
+      "file": "psychrometrics.cc",
+      "line": 44,
+      "params": [
+        {
+          "name": "w",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "T",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyHgAirFnWTdb(double w, double T)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyHFnTdbW",
+      "file": "psychrometrics.cc",
+      "line": 49,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyHFnTdbW(double TDB, double dW)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyHFnTdbW_fast",
+      "file": "psychrometrics.cc",
+      "line": 54,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyHFnTdbW_fast(double TDB, double dW)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyCpAirFnW",
+      "file": "psychrometrics.cc",
+      "line": 59,
+      "params": [
+        {
+          "name": "dw",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyCpAirFnW(double dw)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyCpAirFnW_fast",
+      "file": "psychrometrics.cc",
+      "line": 64,
+      "params": [
+        {
+          "name": "dw",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyCpAirFnW_fast(double dw)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTdbFnHW",
+      "file": "psychrometrics.cc",
+      "line": 69,
+      "params": [
+        {
+          "name": "H",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTdbFnHW(double H, double dW)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhovFnTdbRhLBnd0C",
+      "file": "psychrometrics.cc",
+      "line": 74,
+      "params": [
+        {
+          "name": "Tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "RH",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhovFnTdbRhLBnd0C(double Tdb, double RH)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhovFnTdbWPb",
+      "file": "psychrometrics.cc",
+      "line": 79,
+      "params": [
+        {
+          "name": "Tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhovFnTdbWPb(double Tdb, double dW, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhovFnTdbWPb_fast",
+      "file": "psychrometrics.cc",
+      "line": 84,
+      "params": [
+        {
+          "name": "Tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhovFnTdbWPb_fast(double Tdb, double dW, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhFnTdbRhovLBnd0C",
+      "file": "psychrometrics.cc",
+      "line": 89,
+      "params": [
+        {
+          "name": "Tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Rhovapor",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhFnTdbRhovLBnd0C(double Tdb, double Rhovapor)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTwbFnTdbWPb",
+      "file": "psychrometrics.cc",
+      "line": 94,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Patm",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTwbFnTdbWPb(double TDB, double dW, double Patm)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTwbFnTdbWPb_raw",
+      "file": "psychrometrics.cc",
+      "line": 99,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Patm",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTwbFnTdbWPb_raw(double TDB, double dW, double Patm)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyVFnTdbWPb",
+      "file": "psychrometrics.cc",
+      "line": 104,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyVFnTdbWPb(double TDB, double dW, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyWFnTdbH",
+      "file": "psychrometrics.cc",
+      "line": 109,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "H",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyWFnTdbH(double TDB, double H)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyPsatFnTemp",
+      "file": "psychrometrics.cc",
+      "line": 114,
+      "params": [
+        {
+          "name": "T",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyPsatFnTemp(double T)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyPsatFnTemp_raw",
+      "file": "psychrometrics.cc",
+      "line": 119,
+      "params": [
+        {
+          "name": "T",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyPsatFnTemp_raw(double T)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnHPb",
+      "file": "psychrometrics.cc",
+      "line": 124,
+      "params": [
+        {
+          "name": "H",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnHPb(double H, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnHPb_raw",
+      "file": "psychrometrics.cc",
+      "line": 129,
+      "params": [
+        {
+          "name": "H",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnHPb_raw(double H, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhovFnTdbRh",
+      "file": "psychrometrics.cc",
+      "line": 134,
+      "params": [
+        {
+          "name": "Tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "RH",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhovFnTdbRh(double Tdb, double RH)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhFnTdbRhov",
+      "file": "psychrometrics.cc",
+      "line": 139,
+      "params": [
+        {
+          "name": "Tdb",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Rhovapor",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhFnTdbRhov(double Tdb, double Rhovapor)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyRhFnTdbWPb",
+      "file": "psychrometrics.cc",
+      "line": 144,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyRhFnTdbWPb(double TDB, double dW, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyWFnTdpPb",
+      "file": "psychrometrics.cc",
+      "line": 149,
+      "params": [
+        {
+          "name": "TDP",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyWFnTdpPb(double TDP, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyWFnTdbRhPb",
+      "file": "psychrometrics.cc",
+      "line": 167,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "RH",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyWFnTdbRhPb(double TDB, double RH, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyWFnTdbTwbPb",
+      "file": "psychrometrics.cc",
+      "line": 172,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "TWBin",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyWFnTdbTwbPb(double TDB, double TWBin, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyHFnTdbRhPb",
+      "file": "psychrometrics.cc",
+      "line": 177,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "RH",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyHFnTdbRhPb(double TDB, double RH, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnPb",
+      "file": "psychrometrics.cc",
+      "line": 182,
+      "params": [
+        {
+          "name": "Press",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnPb(double Press)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnPb_raw",
+      "file": "psychrometrics.cc",
+      "line": 187,
+      "params": [
+        {
+          "name": "Press",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnPb_raw(double Press)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTdpFnWPb",
+      "file": "psychrometrics.cc",
+      "line": 192,
+      "params": [
+        {
+          "name": "W",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTdpFnWPb(double W, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTdpFnTdbTwbPb",
+      "file": "psychrometrics.cc",
+      "line": 197,
+      "params": [
+        {
+          "name": "TDB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "TWB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTdpFnTdbTwbPb(double TDB, double TWB, double PB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::F6",
+      "file": "psychrometrics.cc",
+      "line": 202,
+      "params": [
+        {
+          "name": "X",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A0",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A3",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A4",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A5",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double F6(double X, double A0, double A1, double A2, double A3, double A4, double A5)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::F7",
+      "file": "psychrometrics.cc",
+      "line": 207,
+      "params": [
+        {
+          "name": "X",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A0",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A3",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A4",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A5",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "A6",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double F7(double X, double A0, double A1, double A2, double A3, double A4, double A5, double A6)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::CPCW",
+      "file": "psychrometrics.cc",
+      "line": 212,
+      "params": [
+        {
+          "name": "Temperature",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double CPCW(double Temperature)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::CPHW",
+      "file": "psychrometrics.cc",
+      "line": 217,
+      "params": [
+        {
+          "name": "Temperature",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double CPHW(double Temperature)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::RhoH2O",
+      "file": "psychrometrics.cc",
+      "line": 222,
+      "params": [
+        {
+          "name": "TB",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double RhoH2O(double TB)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyDeltaHSenFnTdb2Tdb1W",
+      "file": "psychrometrics.cc",
+      "line": 227,
+      "params": [
+        {
+          "name": "TDB2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "TDB1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "W",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyDeltaHSenFnTdb2Tdb1W(double TDB2, double TDB1, double W)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyDeltaHSenFnTdb2W2Tdb1W1",
+      "file": "psychrometrics.cc",
+      "line": 232,
+      "params": [
+        {
+          "name": "TDB2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "W2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "TDB1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "W1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyDeltaHSenFnTdb2W2Tdb1W1(double TDB2, double W2, double TDB1, double W1)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::CSplineintTsatFnPb",
+      "file": "psychrometrics.cc",
+      "line": 237,
+      "params": [
+        {
+          "name": "x",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double CSplineintTsatFnPb(double x)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyCpAirFnW_then",
+      "file": "psychrometrics.cc",
+      "line": 242,
+      "params": [
+        {
+          "name": "dw1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dw2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyCpAirFnW_then(double dw1, double dw2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyCpAirFnW_fast_then",
+      "file": "psychrometrics.cc",
+      "line": 247,
+      "params": [
+        {
+          "name": "dw1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dw2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyCpAirFnW_fast_then(double dw1, double dw2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyPsatFnTemp_then",
+      "file": "psychrometrics.cc",
+      "line": 252,
+      "params": [
+        {
+          "name": "T1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "T2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyPsatFnTemp_then(double T1, double T2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnPb_then",
+      "file": "psychrometrics.cc",
+      "line": 257,
+      "params": [
+        {
+          "name": "P1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "P2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnPb_then(double P1, double P2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnPb_raw_then",
+      "file": "psychrometrics.cc",
+      "line": 262,
+      "params": [
+        {
+          "name": "P1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "P2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnPb_raw_then(double P1, double P2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnHPb_then",
+      "file": "psychrometrics.cc",
+      "line": 267,
+      "params": [
+        {
+          "name": "H1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "H2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "PB2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnHPb_then(double H1, double PB1, double H2, double PB2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTwbFnTdbWPb_then",
+      "file": "psychrometrics.cc",
+      "line": 272,
+      "params": [
+        {
+          "name": "TDB1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Patm1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "TDB2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Patm2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTwbFnTdbWPb_then(double TDB1, double dW1, double Patm1, double TDB2, double dW2, double Patm2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTwbFnTdbWPb_raw_then",
+      "file": "psychrometrics.cc",
+      "line": 277,
+      "params": [
+        {
+          "name": "TDB1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Patm1",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "TDB2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "dW2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        },
+        {
+          "name": "Patm2",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTwbFnTdbWPb_raw_then(double TDB1, double dW1, double Patm1, double TDB2, double dW2, double Patm2)"
+    },
+    {
+      "name": "EnergyPlus::Psychrometrics::PsyTsatFnPb_interp",
+      "file": "psychrometrics.cc",
+      "line": 282,
+      "params": [
+        {
+          "name": "Press",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false,
+          "native_type": "double"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false,
+      "native_return": "double",
+      "prototype": "double PsyTsatFnPb_interp(double Press)"
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}
